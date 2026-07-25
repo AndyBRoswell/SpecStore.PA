@@ -1,0 +1,1 @@
+# SpecStore.PA
